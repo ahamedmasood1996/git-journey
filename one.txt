@@ -1,2 +1,6 @@
 one
+<<<<<<< HEAD
 this is from staging side
+=======
+this is from main side
+>>>>>>> main
